@@ -1,0 +1,118 @@
+
+/* Basic settings */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #333333;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #263f55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Main content */
+main {
+    width: 85%;
+    margin: 25px auto;
+}
+
+/* Sections */
+.section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+/* Headings */
+h2 {
+    color: #263f55;
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 8px;
+}
+
+/* Profile photo */
+.profile-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #263f55;
+    color: white;
+}
+
+/* Contact form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    margin: 5px 0 12px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #263f55;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #263f55;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Mobile view */
+@media (max-width: 600px) {
+
+    main {
+        width: 92%;
+    }
+
+    .section {
+        padding: 15px;
+    }
+
+    .profile-photo {
+        width: 100px;
+        height: 100px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+
+}
